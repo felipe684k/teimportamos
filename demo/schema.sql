@@ -896,3 +896,6 @@ ALTER TABLE public.banners ADD COLUMN IF NOT EXISTS quantity_tiers text;
 ALTER TABLE public.product_variants ADD COLUMN IF NOT EXISTS es_predeterminada boolean DEFAULT false;
 
 NOTIFY pgrst, 'reload schema';
+
+-- Demo congelada: sin ventas reales, esta tarea dejaría "Más vendidos" en cero.
+SELECT cron.unschedule('refresh-ventas-semana-6h');

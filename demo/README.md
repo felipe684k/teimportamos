@@ -11,6 +11,7 @@ Tiene login, carrito, pedidos y panel. No comparte nada con la tienda real.
 4. Authentication > URL Configuration: poner la URL de Vercel en "Site URL" y `<URL>/**` en "Redirect URLs".
 5. Crear `.env` en la raíz (git lo ignora) con las variables de abajo.
 6. `npm install` y después `node demo/importar.mjs`: carga catálogo y fotos.
+   Opcional: `node demo/pedidos-ficticios.mjs` carga pedidos inventados para el panel.
 7. En Vercel, importar el repo, elegir `portfolio` como rama de producción y cargar las mismas variables.
 
 ## Variables
@@ -33,5 +34,5 @@ credenciales **de prueba**. Sin `RESEND_API_KEY` no se envían emails de la tien
 ## Diferencias con la tienda real
 
 - Los datos bancarios son ficticios.
-- No hay clientes, pedidos ni suscriptores reales.
+- No hay clientes, pedidos ni suscriptores reales: los pedidos `DEMO-xxxx` son inventados.
 - Los precios quedan fijos: no corre la sincronización con el dólar.

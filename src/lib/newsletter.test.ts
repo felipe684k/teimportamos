@@ -1,3 +1,4 @@
+import { SITE_URL } from "./constants";
 import { describe, it, expect } from "vitest";
 import { buildPromotionalEmailHtml } from "./newsletter.functions";
 
@@ -18,7 +19,7 @@ describe("Newsletter Promotional Email Builder", () => {
     expect(html).toContain("Aprovechá 20% de descuento en tecnología.");
     expect(html).toContain("PROMO20");
     expect(html).toContain("Ver Catálogo");
-    expect(html).toContain("https://www.teimportamosarg.com/desuscribir?token=abc123token456");
+    expect(html).toContain(`${SITE_URL}/desuscribir?token=abc123token456`);
     expect(html).toContain("Desuscribirme de estos correos");
   });
 
@@ -32,6 +33,6 @@ describe("Newsletter Promotional Email Builder", () => {
     expect(html).toContain("¡Hola!");
     expect(html).toContain("Novedades en Bazar");
     expect(html).not.toContain("Cupón de Descuento Exclusivo");
-    expect(html).toContain("https://www.teimportamosarg.com/desuscribir?token=tokenxyz789");
+    expect(html).toContain(`${SITE_URL}/desuscribir?token=tokenxyz789`);
   });
 });

@@ -40,4 +40,4 @@ credenciales **de prueba**. Sin `RESEND_API_KEY` no se envían emails de la tien
 ## Visita automática
 
 El plan gratis de Supabase pausa los proyectos sin actividad. Vercel llama a `/api/keepalive` una vez
-por día (`crons` en `vercel.json`) para evitarlo.
+por día (`schedules` en `vercel.json`) para evitarlo.

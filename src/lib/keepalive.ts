@@ -2,7 +2,7 @@
  * GET /api/keepalive — consulta mínima a la base.
  *
  * El plan gratis de Supabase pausa los proyectos sin actividad. Vercel llama a esta ruta una vez
- * por día (ver "crons" en vercel.json). Es de solo lectura, usa la clave pública y no devuelve datos.
+ * por día (ver "schedules" en vercel.json). Es de solo lectura, usa la clave pública y no devuelve datos.
  */
 type PingDb = () => Promise<{ error: { message: string } | null }>;
 

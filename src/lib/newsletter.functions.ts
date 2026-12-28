@@ -8,6 +8,7 @@ import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
 import { supabaseAdmin } from "@/integrations/supabase/client.server";
 import { assertAdmin } from "./admin-auth";
+import { SITE_URL } from "./constants";
 import { verifiedUserFromToken } from "./coupon-usage";
 import { escapeHtml } from "./html-escape";
 import { createRateLimiter, currentClientIp } from "./rate-limit";
@@ -15,7 +16,7 @@ import { createRateLimiter, currentClientIp } from "./rate-limit";
 // Altas al newsletter por IP
 const subscribeLimited = createRateLimiter({ windowMs: 60 * 60 * 1000, max: 5 });
 
-const BASE_URL = "https://www.teimportamosarg.com";
+const BASE_URL = SITE_URL;
 
 export interface NewsletterSubscriber {
   id: string;

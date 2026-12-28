@@ -38,3 +38,6 @@ backups/
 
 # Salida de builds de Vercel (puede incluir código del servidor ya compilado)
 .vercel
+
+# Vínculo local de la CLI de Supabase
+supabase/.temp/

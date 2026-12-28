@@ -1,0 +1,102 @@
+[
+ {
+  "id": "5a5a25a3-0abe-4121-906f-55484e177575",
+  "titulo": "Combo premium 🏀🤯",
+  "subtitulo": "SHORT NBA x5\nColores y talles surtidos",
+  "imagen_url": "{{STORAGE}}/storage-images/combos/8dd02318-2100-4402-90f9-71e89ccea434.webp",
+  "link": "[{\"units\":3,\"price\":69550},{\"units\":5,\"price\":67410}]",
+  "activo": "NO",
+  "precio": "71690",
+  "quantity_tiers": null
+ },
+ {
+  "id": "3588a501-030f-4f89-aa15-26c4d22d14de",
+  "titulo": "Combo remeras adidas",
+  "subtitulo": "Remeras Adidas x4, distintos colores y talles del M al XXL",
+  "imagen_url": "{{STORAGE}}/storage-images/combos/3cfb3040-c76c-42a3-9f25-dbcc6c53e8e8.webp",
+  "link": "",
+  "activo": "SI",
+  "precio": "61320",
+  "quantity_tiers": null
+ },
+ {
+  "id": "487e4403-f00b-4fd6-a56d-78f73ff92dec",
+  "titulo": "Remeras premium de entrenamiento",
+  "subtitulo": "REMERA DEPORTIVA HB x5\nColores y talles surtidos",
+  "imagen_url": "{{STORAGE}}/storage-images/combos/66934973-edac-4c74-a9e7-580cca3d8c78.webp",
+  "link": "[{\"units\":3,\"price\":72760},{\"units\":5,\"price\":70620}]",
+  "activo": "SI",
+  "precio": "74890",
+  "quantity_tiers": null
+ },
+ {
+  "id": "1ca23761-6349-4dd0-9e9a-9e405c49496b",
+  "titulo": "COMBO DEL MES",
+  "subtitulo": "👉 Contiene lo más vendido del mes\n\n* x3 JBL Charge 4\n* x3 Consolas Game Stick Wireless\n* x5 Stanley Quencher\n* x3 Airpods Pro 2\n* x3 Stanley System 1.2L ",
+  "imagen_url": "{{STORAGE}}/store-images/optimized/banners/b2edb8401836026c_8d3bf740fd9b4f51.webp",
+  "link": "",
+  "activo": "NO",
+  "precio": "436237",
+  "quantity_tiers": null
+ },
+ {
+  "id": "a90f9c77-f081-4237-9e51-7338e817a2dd",
+  "titulo": "Combo chombas oasis Adidas",
+  "subtitulo": "Chombas Adidas 6x, distintos colores y talles del M al XXXL",
+  "imagen_url": "{{STORAGE}}/storage-images/combos/6ed4752e-55e1-4e2c-a577-8c51416ee2d8.webp",
+  "link": "",
+  "activo": "SI",
+  "precio": "107530",
+  "quantity_tiers": null
+ },
+ {
+  "id": "f85fa309-f227-485f-a630-8d5cd5d72aa3",
+  "titulo": "25% OFF EN BAZAR",
+  "subtitulo": "💸 25% OFF \nx10 Stanley Quencher 1.2L\nx3 Kits Termo Stanley System 1.2L + Mate\nx5 Botella Sport Stanley Hoopie 500ml",
+  "imagen_url": "{{STORAGE}}/store-images/optimized/banners/888bec0f6ddb71f8_2f39d2f8c0338867.webp",
+  "link": "",
+  "activo": "NO",
+  "precio": "398530",
+  "quantity_tiers": null
+ },
+ {
+  "id": "816582d1-8dd7-41c6-8798-cc95236b5355",
+  "titulo": "Combo Streetwear ENTREGA INMEDIATA",
+  "subtitulo": "REMERA OVER NIKE x4\nColores y talles surtidos",
+  "imagen_url": "{{STORAGE}}/storage-images/combos/25907302-64a1-4842-a72c-9e953976b24a.webp",
+  "link": "[{\"units\":3,\"price\":74900},{\"units\":5,\"price\":72225}]",
+  "activo": "SI",
+  "precio": "80250",
+  "quantity_tiers": null
+ },
+ {
+  "id": "9175b2a8-a945-4ae9-a27d-96f6696e3968",
+  "titulo": "Combo de camperas 🔥 (Entrega Inmediata)",
+  "subtitulo": "Camperas de Adidas x5, distintos colores y talles del S al XXL",
+  "imagen_url": "{{STORAGE}}/storage-images/combos/20884cad-0e77-4110-980c-aa2484095098.webp",
+  "link": "",
+  "activo": "SI",
+  "precio": "91410",
+  "quantity_tiers": null
+ },
+ {
+  "id": "8ae731c7-cb41-4fa6-b1b8-02e2d1867c1a",
+  "titulo": "Combo de remeras adidas",
+  "subtitulo": "Remeras Adidas x6, distintos colores y talles del M al XL",
+  "imagen_url": "{{STORAGE}}/storage-images/combos/689fab96-1271-4115-8268-fe8652981d48.webp",
+  "link": "",
+  "activo": "SI",
+  "precio": "102160",
+  "quantity_tiers": null
+ },
+ {
+  "id": "6937b713-3361-4043-907f-447d1590f385",
+  "titulo": "Combo de Buzos estilo chomba",
+  "subtitulo": "Paquete de 5, distintos colores y talles del S al XXL",
+  "imagen_url": "{{STORAGE}}/storage-images/combos/9d8cf062-05b4-47fd-bd64-3952537d05e3.webp",
+  "link": "",
+  "activo": "SI",
+  "precio": "86040",
+  "quantity_tiers": null
+ }
+]

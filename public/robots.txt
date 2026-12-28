@@ -17,4 +17,3 @@ Allow: /
 Disallow: /api/
 Disallow: /admin
 
-Sitemap: https://www.teimportamosarg.com/sitemap.xml

@@ -1,4 +1,4 @@
-project_id = "dybzgnmghisqapdzgknv"
+project_id = "teimportamos-portfolio"
 
 [functions.sync-binance-prices]
 verify_jwt = false

@@ -1,0 +1,142 @@
+[
+ {
+  "clave": "whatsapp_grupo",
+  "valor": "https://chat.whatsapp.com/D5qPoTN5MciLb9FFzGr3sk?s=cl&p=a&iam=2"
+ },
+ {
+  "clave": "oferta_fin",
+  "valor": ""
+ },
+ {
+  "clave": "about_text",
+  "valor": "Somos un equipo dedicado a traer productos importados originales de tecnología, bazar e indumentaria directo del exterior..."
+ },
+ {
+  "clave": "about_image",
+  "valor": "https://link-a-tu-foto.com/nosotros.jpg"
+ },
+ {
+  "clave": "email",
+  "valor": "teimportamosar@gmail.com"
+ },
+ {
+  "clave": "instagram",
+  "valor": "@te.importamos.arg"
+ },
+ {
+  "clave": "whatsapp_individual",
+  "valor": "+54 9 3418 05-1515"
+ },
+ {
+  "clave": "dolar_cotizacion",
+  "valor": "1600"
+ },
+ {
+  "clave": "transferencia_alias",
+  "valor": "demo.portfolio.no.transferir"
+ },
+ {
+  "clave": "transferencia_cbu",
+  "valor": "0000000000000000000000"
+ },
+ {
+  "clave": "transferencia_titular",
+  "valor": "DEMO - no transferir"
+ },
+ {
+  "clave": "transferencia_banco",
+  "valor": "Banco de prueba"
+ },
+ {
+  "clave": "transferencia_descuento_pct",
+  "valor": "7"
+ },
+ {
+  "clave": "promo_cupon_activo",
+  "valor": "SI"
+ },
+ {
+  "clave": "promo_cupon_descuento_pct",
+  "valor": "10"
+ },
+ {
+  "clave": "calc_flete_kg",
+  "valor": "19"
+ },
+ {
+  "clave": "calc_handling",
+  "valor": "30"
+ },
+ {
+  "clave": "calc_honorarios",
+  "valor": "100"
+ },
+ {
+  "clave": "calc_impuestos_pct",
+  "valor": "55"
+ },
+ {
+  "clave": "calc_aereo_fijo",
+  "valor": "950"
+ },
+ {
+  "clave": "calc_aereo_desde",
+  "valor": "50"
+ },
+ {
+  "clave": "calc_aereo_hasta",
+  "valor": "250"
+ },
+ {
+  "clave": "calc_barco_fijo",
+  "valor": "100"
+ },
+ {
+  "clave": "calc_barco_desde",
+  "valor": "250"
+ },
+ {
+  "clave": "cat_discount_zapatillas",
+  "valor": "[{\"units\":5,\"percent\":5},{\"units\":10,\"percent\":10}]"
+ },
+ {
+  "clave": "cat_discount_perfumes árabes",
+  "valor": "[{\"units\":5,\"percent\":5},{\"units\":10,\"percent\":10}]"
+ },
+ {
+  "clave": "cat_discount_insumos barber",
+  "valor": "[{\"units\":5,\"percent\":5},{\"units\":10,\"percent\":10}]"
+ },
+ {
+  "clave": "cat_discount_tecnología",
+  "valor": "[{\"units\":5,\"percent\":5},{\"units\":10,\"percent\":10}]"
+ },
+ {
+  "clave": "cat_discount_perfumes diseñador",
+  "valor": "[{\"units\":5,\"percent\":5},{\"units\":10,\"percent\":10}]"
+ },
+ {
+  "clave": "cat_discount_bazar",
+  "valor": "[{\"units\":5,\"percent\":5},{\"units\":10,\"percent\":10}]"
+ },
+ {
+  "clave": "cat_discount_indumentaria",
+  "valor": "[{\"units\":5,\"percent\":5},{\"units\":10,\"percent\":10}]"
+ },
+ {
+  "clave": "cat_discount_electrodomésticos",
+  "valor": "[{\"units\":5,\"percent\":5},{\"units\":10,\"percent\":10}]"
+ },
+ {
+  "clave": "cat_discount_suplementación",
+  "valor": "[{\"units\":5,\"percent\":5},{\"units\":10,\"percent\":10}]"
+ },
+ {
+  "clave": "cat_discount_vapers",
+  "valor": "[{\"units\":5,\"percent\":5},{\"units\":10,\"percent\":10}]"
+ },
+ {
+  "clave": "cat_discount_mates",
+  "valor": "[{\"units\":5,\"percent\":5},{\"units\":10,\"percent\":10},{\"units\":20,\"percent\":12}]"
+ }
+]

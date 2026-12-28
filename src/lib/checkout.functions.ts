@@ -1,5 +1,6 @@
 import { createServerFn } from "@tanstack/react-start";
 import { couponUsedByDni, hasUsedCoupon, verifiedUserFromToken } from "./coupon-usage";
+import { SITE_URL } from "./constants";
 import { priceOrderItems } from "./order-pricing";
 import { createRateLimiter, currentClientIp, RATE_LIMIT_MSG } from "./rate-limit";
 
@@ -13,8 +14,9 @@ const checkoutLimited = createRateLimiter({ windowMs: 60 * 60 * 1000, max: 30 })
 const ALLOWED_ORIGINS = new Set([
   "https://www.teimportamosarg.com",
   "https://teimportamosarg.com",
+  SITE_URL,
 ]);
-const FALLBACK_ORIGIN = "https://www.teimportamosarg.com";
+const FALLBACK_ORIGIN = SITE_URL;
 
 function safeOrigin(raw: string): string {
   try {

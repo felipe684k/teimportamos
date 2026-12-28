@@ -2,7 +2,7 @@ import { createClient } from "@supabase/supabase-js";
 import fs from "fs";
 import path from "path";
 
-const BASE_URL = "https://www.teimportamosarg.com";
+const DEFAULT_BASE_URL = "https://www.teimportamosarg.com";
 
 // Read .env if present
 const envVars = { ...process.env };
@@ -24,6 +24,8 @@ try {
 
 const SUPABASE_URL = envVars.SUPABASE_URL || envVars.VITE_SUPABASE_URL;
 const SUPABASE_KEY = envVars.SUPABASE_SERVICE_ROLE_KEY || envVars.VITE_SUPABASE_ANON_KEY;
+
+const BASE_URL = (envVars.VITE_SITE_URL || DEFAULT_BASE_URL).replace(/\/+$/, "");
 
 async function generateSitemap() {
   console.log("Generando sitemap.xml...");

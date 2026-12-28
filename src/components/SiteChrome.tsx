@@ -35,7 +35,7 @@ export function SiteHeader({ config }: { config: SiteConfig }) {
         </Link>
 
         <div className="flex shrink-0 items-center gap-1 sm:gap-3">
-          <nav className="mr-1 hidden items-center gap-6 text-sm font-semibold md:flex">
+          <nav className="mr-1 hidden items-center gap-6 text-sm font-semibold lg:flex">
             <Link to="/" hash="ofertas" className="text-muted-foreground hover:text-primary">
               Ofertas
             </Link>
@@ -55,7 +55,7 @@ export function SiteHeader({ config }: { config: SiteConfig }) {
           <Link
             to="/catalogo"
             aria-label="Ver catálogo"
-            className="inline-flex items-center gap-1 rounded-full border border-border px-2 py-1 text-xs font-semibold text-foreground hover:border-primary hover:text-primary md:hidden"
+            className="inline-flex items-center gap-1 rounded-full border border-border px-2 py-1 text-xs font-semibold text-foreground hover:border-primary hover:text-primary lg:hidden"
           >
             <LayoutGrid className="h-3.5 w-3.5 shrink-0" />
             <span>Catálogo</span>
@@ -63,7 +63,7 @@ export function SiteHeader({ config }: { config: SiteConfig }) {
           <Link
             to="/calculadora"
             aria-label="Calculadora de importaciones"
-            className="inline-flex items-center rounded-full border border-border px-2 py-1 text-xs font-semibold text-foreground hover:border-primary hover:text-primary md:hidden"
+            className="inline-flex items-center rounded-full border border-border px-2 py-1 text-xs font-semibold text-foreground hover:border-primary hover:text-primary lg:hidden"
           >
             <span>Calculadora</span>
           </Link>
@@ -81,7 +81,7 @@ export function SiteHeader({ config }: { config: SiteConfig }) {
             )}
           </Link>
           <a
-            className="btn-base hidden bg-whatsapp px-4 py-2.5 text-xs text-whatsapp-foreground sm:inline-flex"
+            className="btn-base hidden bg-whatsapp px-4 py-2.5 text-xs text-whatsapp-foreground md:inline-flex"
             href={waLink(config)}
             target="_blank"
             rel="noopener noreferrer"

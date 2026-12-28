@@ -45,6 +45,7 @@ function isH3SwallowedErrorBody(body: string): boolean {
 }
 
 import { handleImageProxy } from "./lib/image-proxy";
+import { handleKeepalive } from "./lib/keepalive";
 import { handleMpWebhook } from "./lib/mp-webhook";
 import { withSecurityHeaders } from "./lib/security-headers";
 
@@ -72,6 +73,9 @@ async function handleRequest(request: Request, env: unknown, ctx: unknown): Prom
       return noIndex(
         await handleImageProxy(request, ctx as { waitUntil(p: Promise<unknown>): void }),
       );
+    }
+    if (url.pathname === "/api/keepalive") {
+      return await handleKeepalive(request);
     }
     if (url.pathname === "/api/mp-webhook") {
       return await handleMpWebhook(request);

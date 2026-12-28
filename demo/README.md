@@ -36,3 +36,8 @@ credenciales **de prueba**. Sin `RESEND_API_KEY` no se envían emails de la tien
 - Los datos bancarios son ficticios.
 - No hay clientes, pedidos ni suscriptores reales: los pedidos `DEMO-xxxx` son inventados.
 - Los precios quedan fijos: no corre la sincronización con el dólar.
+
+## Visita automática
+
+El plan gratis de Supabase pausa los proyectos sin actividad. Vercel llama a `/api/keepalive` una vez
+por día (`crons` en `vercel.json`) para evitarlo.

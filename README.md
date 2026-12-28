@@ -1,144 +1,72 @@
-# 🛒 Te Importamos — E-Commerce Store
+# Te Importamos · Tienda online mayorista
 
-**Te Importamos** es una plataforma de comercio electrónico de alto rendimiento para venta minorista y mayorista de productos importados. Construida sobre **TanStack Start (React 19 + SSR + Vite)**, conectada con **Supabase** (Base de datos, Autenticación y Storage), **Mercado Pago** para procesamiento de pagos y **Resend** para notificaciones transaccionales.
+Tienda de productos importados con catálogo, carrito, pagos, cotizador de importaciones y panel de administración. La desarrollamos para un negocio real de Argentina. Este repositorio es mi versión de portfolio: una copia independiente, con su propia base de datos.
 
----
+**[Ver la demo → teimportamos.vercel.app](https://teimportamos.vercel.app)**
 
-## ✨ Características Principales
+> Es una demo: no se realizan ventas. Los pedidos y clientes que aparecen en las capturas son inventados.
 
-### 🛍️ Experiencia de Compra & Catálogo
-- **Catálogo Dinámico & Filtros**: Búsqueda en tiempo real por nombre, filtrado por categorías, ofertas del día y productos más vendidos.
-- **Sistema de Talles y Variantes**:
-  - Talles especializados para calzado (35-45) y vestimenta (XS-XXXL).
-  - Variantes de color y fotos personalizadas con precios específicos por variante.
-- **Reglas de Compra Mayorista y Mínimos**:
-  - Compra mínima por categoría (unidades o monto mínimo configurable).
-  - Descuentos escalonados por volumen y combinación de productos dentro de la misma categoría.
-- **Sección de Combos & Banners**: Promociones destacadas con cuenta regresiva interactiva y landing de combos dedicados.
+![Catálogo con buscador y filtros por categoría](docs/capturas/catalogo.jpg)
 
-### 💳 Flujo de Checkout Flexible
-- **Mercado Pago**: Integración completa con Checkout Pro y tarjeta en sitio.
-- **Transferencia / Efectivo**: Descuentos automáticos configurables por método de pago directo.
-- **Derivación por WhatsApp**: Flujo automatizado para productos de atención personalizada (por ejemplo calzado especial o ventas asistidas).
-- **Notificaciones por Email**: Envío automático de confirmaciones de compra tanto al comprador como al administrador vía **Resend**.
+## Mi rol
 
-### 🛡️ Panel de Administración (`/admin`)
-- **Gestión Integral de Productos**: Creación, edición, control de stock, fotos múltiples, variantes, talles, badges y visibilidad.
-- **Control de Órdenes**: Seguimiento en tiempo real del estado del pedido (Pendiente, Pagado, Entregado, Cancelado) y detalle del cliente.
-- **Configuración del Negocio**: Ajuste dinámico de teléfonos de WhatsApp, redes sociales, reglas de categorías, banners de promoción y costos de envío.
+Trabajé en el proyecto de agosto a diciembre de 2026, junto a [Manuel Berasategui](https://github.com/ManuelBerasategui). Soy autor de más de 400 de los cerca de 600 commits del historial. Participé en la tienda, las reglas de precios, el panel de administración, la calculadora de importaciones, la optimización de imágenes y la seguridad.
 
----
+El proyecto arrancó con una plantilla de Lovable y usamos asistentes de IA durante el desarrollo.
 
-## 🚀 Tecnologías
+## Panel de administración
 
-- **Framework**: [TanStack Start](https://tanstack.com/router) (React 19, Vite, Server-Side Rendering, Nitro Engine).
-- **Estilos & UI**: [Tailwind CSS v4](https://tailwindcss.com), Lucide Icons, Radix UI Primitives, Sonner (Toasts), Embla Carousel.
-- **Base de Datos & Auth**: [Supabase](https://supabase.com) (PostgreSQL, Row Level Security, Storage de imágenes, Auth).
-- **Pagos**: [Mercado Pago SDK](https://www.mercadopago.com.ar/developers).
-- **Emails Transaccionales**: [Resend](https://resend.com).
-- **Testing & Seguridad**: Vitest, Semgrep (AppSec & SAST), ESLint v9, Prettier.
+Solo entra la cuenta administradora, así que estas capturas muestran lo que no se ve desde la demo.
 
----
+| Pedidos | Productos |
+| --- | --- |
+| ![Panel de pedidos con totales y filtros por medio de pago](docs/capturas/panel-pedidos.jpg) | ![Panel de productos con precios base, estado y acciones](docs/capturas/panel-productos.jpg) |
 
-## 📂 Estructura del Proyecto
+## Qué hace
 
-```text
-offer-sync-store/
-├── public/                     # Recursos estáticos
-├── supabase/                   # Migraciones y configuraciones locales
-├── src/
-│   ├── routes/                 # Enrutamiento basado en archivos (TanStack Router)
-│   │   ├── __root.tsx          # Layout raíz, Providers y Header/Footer
-│   │   ├── index.tsx           # Portada (Banners, Ofertas, Mínimos, Reseñas)
-│   │   ├── catalogo.tsx        # Catálogo general y filtros
-│   │   ├── producto.$id.tsx    # Detalle de producto, talles y variantes
-│   │   ├── combo.$index.tsx    # Vista detallada de combos
-│   │   ├── carrito.tsx         # Carrito y validación de reglas de compra
-│   │   ├── auth.tsx            # Login, Registro y Recuperación
-│   │   ├── reset-password.tsx  # Restablecimiento de contraseña
-│   │   ├── gracias.tsx         # Confirmación y estado de orden
-│   │   ├── admin.index.tsx     # Redirección del panel admin
-│   │   ├── admin.productos.tsx # Gestión de catálogo y stock
-│   │   ├── admin.ordenes.tsx   # Panel de control de pedidos
-│   │   └── admin.configuracion.tsx # Configuración global de la tienda
-│   ├── components/             # Componentes de interfaz de usuario
-│   │   ├── ui/                 # Componentes atómicos (Botones, Diálogos, etc.)
-│   │   ├── CheckoutFlow.tsx    # Formulario y pasarelas de pago
-│   │   ├── ProductCard.tsx     # Tarjeta de producto reutilizable
-│   │   ├── SiteChrome.tsx      # Barra de navegación y pie de página
-│   │   ├── AdminHeader.tsx     # Navegación del panel de administración
-│   │   └── CardPaymentForm.tsx # Formulario seguro de pago
-│   ├── lib/                    # Lógica de negocio y Server Functions
-│   │   ├── store.ts            # Tipos, parseo de reglas y helpers de precios
-│   │   ├── cart.tsx            # Contexto global del carrito de compras
-│   │   ├── products.functions.ts # Server functions para CRUD de productos
-│   │   ├── orders.functions.ts # Server functions para procesamiento de órdenes
-│   │   ├── checkout.functions.ts # Creación de preferencias Mercado Pago
-│   │   ├── email.functions.ts  # Plantillas y despacho de emails con Resend
-│   │   └── store.test.ts       # Tests unitarios de reglas y descuentos
-│   └── integrations/           # Clientes externos (Supabase Client/Server)
-```
+- **Catálogo:** búsqueda que ignora tildes, filtros, ofertas, combos, talles y variantes con precio propio.
+- **Venta mayorista:** mínimos de compra por categoría y descuentos por cantidad, configurables desde el panel.
+- **Pagos:** Mercado Pago (Checkout Pro) o transferencia con descuento.
+- **Calculadora de importaciones:** estima flete, impuestos y honorarios, elige avión o barco según el peso y genera una cotización para imprimir.
+- **Cotización con IA:** lee capturas de una publicación de Alibaba y completa la calculadora con precios y peso.
+- **Panel:** productos, combos, ofertas, pedidos y configuración del negocio.
 
----
+![Calculadora de importaciones](docs/capturas/calculadora.jpg)
 
-## 🛠️ Configuración e Instalación Local
+## Decisiones técnicas
 
-### 1. Requisitos Previos
-- [Node.js](https://nodejs.org) (v20 o superior recomendado).
-- Cuenta en [Supabase](https://supabase.com).
-- Cuenta de desarrollador en [Mercado Pago](https://www.mercadopago.com.ar/developers).
-- *(Opcional)* Cuenta en [Resend](https://resend.com) para emails.
+- **El precio del navegador nunca se usa para cobrar.** El servidor identifica cada ítem en la base y recalcula el total con las mismas reglas que la tienda. Si no puede, rechaza el pedido. → [`order-pricing.ts`](src/lib/order-pricing.ts)
+- **Un pago se confirma solo consultando a Mercado Pago.** El aviso del webhook no se toma como prueba: el servidor busca ese pago en la API y compara pedido y monto. → [`mp-webhook.ts`](src/lib/mp-webhook.ts), [`mp-verify.ts`](src/lib/mp-verify.ts)
+- **Las fotos pasan por un proxy con caché de un año.** Se convierten a WebP, tienen miniaturas y se sirven desde la CDN de Vercel, para no agotar el tráfico de Supabase. El proxy solo acepta orígenes autorizados. → [`image-proxy.ts`](src/lib/image-proxy.ts)
+- **Los permisos se deciden en el servidor.** La identidad del administrador sale del token de sesión verificado, y la base usa Row Level Security. → [`admin-auth.ts`](src/lib/admin-auth.ts)
 
-### 2. Clonar e Instalar
+Hay 291 tests automáticos sobre precios, pagos, imágenes y seguridad, además de análisis estático con Semgrep.
+
+## Tecnologías
+
+| Área | Herramientas |
+| --- | --- |
+| Frontend | React 19, TypeScript, TanStack Start / Router / Query, Tailwind CSS 4, Radix UI |
+| Backend | Server functions de TanStack Start sobre Nitro, Zod |
+| Datos | Supabase: PostgreSQL, Auth y Storage |
+| Servicios | Mercado Pago, Resend, Gemini / Claude |
+| Calidad | Vitest, Semgrep, ESLint |
+| Hosting | Vercel |
+
+## Qué está apagado en la demo
+
+Mercado Pago, los emails de la tienda y la lectura de capturas con IA necesitan claves propias, que no están cargadas. El código está completo en el repositorio.
+
+## Correrlo localmente
+
+Hace falta Node.js 22 o superior y un proyecto de Supabase vacío.
+
 ```bash
-git clone https://github.com/ManuelBerasategui/offer-sync-store.git
-cd offer-sync-store
+git clone https://github.com/felipe684k/teimportamos.git
+cd teimportamos
 npm install
-```
-
-### 3. Variables de Entorno (`.env`)
-Crear un archivo `.env` en la raíz del proyecto con la siguiente configuración:
-
-```env
-# Mercado Pago
-VITE_MERCADOPAGO_PUBLIC_KEY=tu_public_key_mercadopago
-MERCADOPAGO_ACCESS_TOKEN=tu_access_token_mercadopago
-
-# Supabase (Público y Server)
-VITE_SUPABASE_URL=https://tu-proyecto.supabase.co
-VITE_SUPABASE_PUBLISHABLE_KEY=tu_anon_key_supabase
-SUPABASE_URL=https://tu-proyecto.supabase.co
-SUPABASE_SERVICE_ROLE_KEY=tu_service_role_key_supabase
-
-# Administradores (emails separados por coma para acceso al panel /admin)
-ADMIN_EMAILS=admin@teimportamos.com,tu-email@gmail.com
-
-# Resend (Emails transaccionales)
-RESEND_API_KEY=re_xxxxxxxxxxxxxxxx
-RESEND_FROM="Te Importamos <notificaciones@tudominio.com>"
-```
-
-### 4. Ejecutar en Desarrollo
-```bash
 npm run dev
+npm test
 ```
-La aplicación estará disponible en `http://localhost:3000`.
 
----
-
-## 📜 Scripts Disponibles
-
-- `npm run dev`: Inicia el servidor de desarrollo Vite con SSR habilitado.
-- `npm run build`: Compila la aplicación optimizada para producción.
-- `npm run preview`: Previsualiza la versión construida localmente.
-- `npm run test`: Ejecuta los tests unitarios con Vitest.
-- `npm run lint`: Ejecuta ESLint para validar la calidad del código.
-- `npm run format`: Formatea el código con Prettier.
-- `npm run security:scan`: Análisis estático de seguridad con Semgrep.
-
----
-
-## 🔒 Seguridad y Buenas Prácticas
-- **Autenticación y Roles**: Acceso protegido a rutas `/admin` validado en el servidor contra la lista `ADMIN_EMAILS`.
-- **Row Level Security (RLS)**: Políticas estrictas en Supabase para proteger datos de órdenes y configuración.
-- **Validación Estricta**: Sanitización de inputs y validación de esquemas con Zod.
+La base de datos, las variables de entorno y la carga del catálogo están explicadas en [`demo/README.md`](demo/README.md).
